@@ -1,0 +1,13 @@
+name: cafe_manager
+description: A comprehensive command-line cafe shop management system for handling menu items, inventory, customers, orders, and sales transactions.
+version: 1.0.0
+repository: https://github.com/my_org/cafe_manager
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
